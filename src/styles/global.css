@@ -320,12 +320,12 @@ h3 {
   background-image: radial-gradient(circle at 50% 50%, transparent 0 34%, rgb(0 0 0 / 0.5) 72%);
   background-size: 4px 4px;
   mix-blend-mode: multiply;
-  opacity: 0.3;
+  opacity: 0.22;
 }
 
 /* Every other line a little darker, softly. */
 .crt-lines {
-  background: repeating-linear-gradient(to bottom, transparent 0 2px, rgb(0 0 0 / 0.1) 3px, transparent 4px);
+  background: repeating-linear-gradient(to bottom, transparent 0 2px, rgb(0 0 0 / 0.075) 3px, transparent 4px);
   mix-blend-mode: multiply;
 }
 

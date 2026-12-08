@@ -1,0 +1,202 @@
+---
+// The episode on YouTube, in a small screen that floats over the page. It stays empty until a timecode
+// is clicked, so nothing loads from YouTube before then. The behaviour is in src/scripts/player.ts.
+
+interface Props {
+  /** The episode's YouTube watch URL. */
+  youtube: string;
+  number: string;
+}
+
+const { youtube, number } = Astro.props;
+const videoId = new URL(youtube).searchParams.get("v");
+---
+
+{
+  videoId && (
+    <aside class="player" data-player data-video={videoId} hidden aria-label="Videosoitin">
+      <div class="bar" data-drag title="Siirrä vetämällä">
+        <span class="grip" aria-hidden="true">⠿</span>
+        <span class="label">Jakso {number}</span>
+        <span class="now" data-now />
+        <div class="tools">
+          <a class="tool" data-open href={youtube} rel="noopener" aria-label="Avaa YouTubessa" title="Avaa YouTubessa">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 4.5h6v6M11.5 4.5l-7 7" /></svg>
+          </a>
+          <button class="tool" type="button" data-close aria-label="Sulje soitin" title="Sulje (Esc)">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 4.5l7 7M11.5 4.5l-7 7" /></svg>
+          </button>
+        </div>
+      </div>
+      <div class="frame">
+        <div data-mount />
+      </div>
+    </aside>
+  )
+}
+
+<style>
+  .player {
+    position: fixed;
+    right: var(--gutter);
+    /* Above the function keys. */
+    bottom: calc(var(--bar) + clamp(20px, 2.6vw, 36px));
+    z-index: 40;
+    width: clamp(300px, 27vw, 460px);
+    background: var(--black);
+    outline: 1px solid var(--rule);
+    box-shadow:
+      0 0 0 1px rgb(0 0 0 / 0.6),
+      0 18px 60px rgb(0 0 0 / 0.7),
+      0 0 28px rgb(255 234 208 / 0.08);
+    transform-origin: 50% 50%;
+    animation: power-on 320ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+
+  .player[hidden] {
+    display: none;
+  }
+
+  /* A tube switching on: a bright line, then the picture opens up from it. */
+  @keyframes power-on {
+    0% {
+      transform: scale(0.6, 0.004);
+      filter: brightness(4);
+    }
+    45% {
+      transform: scale(1, 0.004);
+      filter: brightness(3);
+    }
+    100% {
+      transform: scale(1, 1);
+      filter: brightness(1);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .player {
+      animation: none;
+    }
+  }
+
+  .bar {
+    display: flex;
+    align-items: center;
+    gap: 0.75em;
+    min-height: 32px;
+    padding: 0 0 0 0.6em;
+    font-size: var(--t-small);
+    border-bottom: 1px solid var(--rule);
+    cursor: grab;
+    touch-action: none;
+    user-select: none;
+  }
+
+  .grip {
+    flex: none;
+    color: var(--faint);
+    font-size: 1rem;
+    line-height: 1;
+  }
+
+  .bar:hover .grip {
+    color: var(--phosphor);
+  }
+
+  /* While it moves, the video must not take the pointer. */
+  .player.dragging {
+    box-shadow:
+      0 0 0 1px rgb(0 0 0 / 0.6),
+      0 24px 80px rgb(0 0 0 / 0.8),
+      0 0 32px rgb(255 234 208 / 0.16);
+  }
+
+  .player.dragging .bar {
+    cursor: grabbing;
+  }
+
+  .player.dragging .frame {
+    pointer-events: none;
+  }
+
+  .bar .label {
+    flex: none;
+  }
+
+  .now {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+
+  .tools {
+    flex: none;
+    display: flex;
+    align-self: stretch;
+  }
+
+  .tool {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    border: 0;
+    /* The divider as a shadow, so the icon centres in the full square. */
+    box-shadow: inset 1px 0 0 var(--rule);
+    background: none;
+    color: var(--dim);
+    text-decoration: none;
+    cursor: pointer;
+  }
+
+  .tool svg {
+    width: 14px;
+    height: 14px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    filter: drop-shadow(0 0 3px var(--halo));
+  }
+
+  .tool:hover svg {
+    filter: none;
+  }
+
+  .tool:hover {
+    background: var(--phosphor);
+    color: var(--black);
+    text-shadow: none;
+  }
+
+  .frame {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    background: #000;
+  }
+
+  .frame :global(iframe) {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+
+  @media (max-width: 760px) {
+    .player {
+      left: var(--gutter);
+      width: auto;
+      bottom: calc(var(--bar) + 16px);
+    }
+  }
+</style>
+
+<script>
+  import "../scripts/player.ts";
+</script>

@@ -2,6 +2,7 @@
 import type { GetStaticPaths } from "astro";
 import Footer from "../../components/Footer.astro";
 import Inline from "../../components/Inline.astro";
+import MiniPlayer from "../../components/MiniPlayer.astro";
 import Mistakes from "../../components/Mistakes.astro";
 import Base from "../../layouts/Base.astro";
 import {
@@ -125,7 +126,7 @@ const jsonLd = {
               {e.chapters.map((c) => (
                 <li>
                   {youtubeAt(c.time) ? (
-                    <a class="ct" href={youtubeAt(c.time)} rel="noopener" aria-label={`Katso YouTubessa kohdasta ${timestamp(c.time)}`}>
+                    <a class="ct" href={youtubeAt(c.time)} data-t={c.time} rel="noopener" aria-label={`Katso kohdasta ${timestamp(c.time)}`}>
                       {timestamp(c.time)}
                     </a>
                   ) : (
@@ -177,7 +178,7 @@ const jsonLd = {
                             </details>
                             {
                               youtubeAt(c.time) ? (
-                                <a class="t" href={youtubeAt(c.time)} rel="noopener" aria-label={`Katso YouTubessa kohdasta ${timestamp(c.time)}`}>
+                                <a class="t" href={youtubeAt(c.time)} data-t={c.time} rel="noopener" aria-label={`Katso kohdasta ${timestamp(c.time)}`}>
                                   {timestamp(c.time)}
                                 </a>
                               ) : (
@@ -245,7 +246,7 @@ const jsonLd = {
               <div class="transcript quiet">
                 {lines.map((p) => (
                   <p id={`t${Math.floor(p.start)}`}>
-                    <a class="ts dim" href={`#t${Math.floor(p.start)}`}>{timestamp(p.start)}</a>
+                    <a class="ts dim" href={`#t${Math.floor(p.start)}`} data-t={e.links?.youtube ? Math.floor(p.start) : undefined}>{timestamp(p.start)}</a>
                     <span>{p.text}</span>
                   </p>
                 ))}
@@ -265,6 +266,8 @@ const jsonLd = {
       )
     }
   </article>
+
+  {e.links?.youtube && <MiniPlayer youtube={e.links.youtube} number={pad(e.number)} />}
 
   <Footer slot="footer" />
 </Base>
@@ -342,6 +345,18 @@ const jsonLd = {
     background: var(--phosphor);
     color: var(--black);
     text-shadow: none;
+  }
+
+  /* The chapter the player is in. */
+  .chapters li[data-playing] .ct {
+    background: var(--phosphor);
+    color: var(--black);
+    text-shadow: none;
+    box-shadow: 0 0 14px var(--halo);
+  }
+
+  .chapters li[data-playing] > span::before {
+    content: "▶ ";
   }
 
   /* Right under the title, so the links are on the first screen, phone included. */
