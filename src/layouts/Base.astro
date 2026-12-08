@@ -1,6 +1,7 @@
 ---
 import "@fontsource/ibm-plex-mono/400.css";
 import "../styles/global.css";
+import Channels from "../components/Channels.astro";
 import { SITE } from "../data/site.ts";
 
 export type Key = { key: string; name: string; href: string };
@@ -90,7 +91,10 @@ const KEYS: Key[] = [
           }
           <span aria-hidden="true">&gt;</span><span class="cursor" aria-hidden="true"></span>
         </nav>
-        <p class="tagline">{SITE.tagline}</p>
+        <div class="top-end">
+          <p class="tagline">{SITE.tagline}</p>
+          <Channels />
+        </div>
       </div>
     </header>
 

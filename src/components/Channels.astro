@@ -1,0 +1,114 @@
+---
+// The show's channels, top right on every page: drawn in phosphor lines, lit like the function keys.
+import { PLATFORMS } from "../data/site.ts";
+
+const channels = PLATFORMS.filter((p) => p.id !== "rss" && p.href);
+---
+
+<nav class="channels" aria-label="Kanavat">
+  <ul>
+    {
+      channels.map((p) => (
+        <li>
+          <a href={p.href} rel="noopener" data-channel={p.id}>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              {p.id === "spotify" && (
+                <>
+                  <circle cx="12" cy="12" r="9.75" />
+                  <path d="M7 9.4c3.5-1 7.3-.6 10.2 1.1M7.6 12.5c2.8-.8 5.8-.4 8.1 1M8.2 15.5c2.2-.6 4.4-.3 6.2.8" />
+                </>
+              )}
+              {p.id === "apple" && (
+                <>
+                  <circle class="fill" cx="12" cy="10" r="2.1" />
+                  <path d="M8.2 14a5.6 5.6 0 1 1 7.6 0M5.6 16.8a9.1 9.1 0 1 1 12.8 0M12 14v7" />
+                </>
+              )}
+              {p.id === "youtube" && (
+                <>
+                  <rect x="2.25" y="5.25" width="19.5" height="13.5" rx="4" />
+                  <path class="fill" d="M10 9.2v5.6l4.9-2.8z" />
+                </>
+              )}
+            </svg>
+            <span class="name">{p.name}</span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</nav>
+
+<style>
+  .channels ul {
+    display: flex;
+    gap: clamp(6px, 0.8vw, 12px);
+    padding: 0;
+    list-style: none;
+  }
+
+  .channels a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55em;
+    padding: 1px 0.65em;
+    color: var(--dim);
+    outline: 1px solid var(--rule);
+    text-decoration: none;
+    white-space: nowrap;
+    transition:
+      color 120ms,
+      outline-color 120ms;
+  }
+
+  .icon {
+    flex: none;
+    width: 1.25em;
+    height: 1.25em;
+    fill: none;
+    stroke: var(--phosphor);
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    /* The same beam as the text: red left, blue right, a warm halo. */
+    filter: drop-shadow(-0.6px 0 0 var(--red)) drop-shadow(0.6px 0 0 var(--blue)) drop-shadow(0 0 3px var(--halo));
+  }
+
+  .icon .fill {
+    fill: var(--phosphor);
+    stroke: none;
+  }
+
+  .channels a:hover {
+    background: var(--phosphor);
+    color: var(--black);
+    outline-color: var(--phosphor);
+    text-shadow: none;
+    box-shadow: 0 0 14px var(--halo);
+  }
+
+  .channels a:hover .icon {
+    stroke: var(--black);
+    filter: none;
+  }
+
+  .channels a:hover .icon .fill {
+    fill: var(--black);
+  }
+
+  /* A phone gets the marks alone; each link keeps its name for screen readers. */
+  @media (max-width: 760px) {
+    .channels a {
+      padding: 3px 0.45em;
+    }
+
+    .channels .name {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+  }
+</style>

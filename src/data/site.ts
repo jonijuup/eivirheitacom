@@ -15,7 +15,7 @@ export const SITE = {
 /** Where to listen. A link left as null is shown as coming soon. */
 export const PLATFORMS: { id: string; name: string; href: string | null }[] = [
   { id: "spotify", name: "Spotify", href: "https://open.spotify.com/show/1s1kKHiFm5cmSLzWCLUWpo" },
-  { id: "apple", name: "Apple Podcasts", href: "https://podcasts.apple.com/us/podcast/ei-virheit%C3%A4-podcast/id6819228625" },
+  { id: "apple", name: "Apple Podcasts", href: "https://podcasts.apple.com/fi/podcast/ei-virheit%C3%A4-podcast/id6819228625" },
   { id: "youtube", name: "YouTube", href: "https://www.youtube.com/@eivirheita" },
   { id: "rss", name: "RSS", href: "https://api.riverside.com/hosting/KqBdd6O9.rss" },
 ];
