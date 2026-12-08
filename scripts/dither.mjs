@@ -126,6 +126,7 @@ async function dither(src, { width, crop, style = STYLE, tone, out }) {
 const EPISODES = [
   { id: "01", src: "media/episodes/01.png" },
   { id: "02", src: "media/episodes/02.png" },
+  { id: "03", src: "media/episodes/03.png" },
 ];
 
 /** Faces are lit against black: darker and harder than the full artwork, so they keep their features. */
