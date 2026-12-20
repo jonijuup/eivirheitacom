@@ -84,6 +84,7 @@ export const EPISODES: Episode[] = [
     transcript: "04.srt",
     links: {
       spotify: "https://open.spotify.com/episode/5KcBmsdx9i0jpqOEWq5Utl",
+      apple: "https://podcasts.apple.com/fi/podcast/jakso-4-pelej%C3%A4-joita-kukaan-ei-pelaa/id6819228625?i=1000808543855",
       youtube: "https://www.youtube.com/watch?v=MoAlMwC6w54",
     },
   },
