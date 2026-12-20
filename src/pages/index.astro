@@ -17,8 +17,8 @@ import {
 import { ELSEWHERE, HOSTS, hostList, PLATFORMS, SITE } from "../data/site.ts";
 
 const latest = EPISODES[0];
-/** The newest episodes listed in the hero; the rest are in the episode list below. */
-const HERO_EPISODES = 3;
+/** The newest episodes listed in the hero; any older ones are in the episode list below. */
+const HERO_EPISODES = 4;
 const totalMinutes = Math.round(EPISODES.reduce((sum, e) => sum + e.seconds, 0) / 60);
 const latestLinks = episodeLinks(latest, PLATFORMS).filter((p) => p.id !== "rss" && p.href);
 const totalMistakes = EPISODES.reduce((sum, e) => sum + mistakesFound(e), 0);
@@ -70,8 +70,7 @@ const jsonLd = {
 
     <div class="hero-foot grid">
       <p class="lead">{hostList()} puhuvat tekoälystä ja teknologiasta.</p>
-      <nav class="latest" aria-labelledby="uusimmat">
-        <p class="label" id="uusimmat">Jaksot</p>
+      <nav class="latest" aria-label="Jaksot">
         <ol>
           {
             EPISODES.slice(0, HERO_EPISODES).map((e) => (
@@ -326,13 +325,13 @@ const jsonLd = {
 
   .latest {
     grid-column: 8 / span 5;
-    padding-top: 14px;
+    padding-top: 10px;
     border-top: 1px solid var(--rule);
   }
 
   .latest ol {
     padding: 0;
-    margin: 6px 0 0;
+    margin: 0;
     list-style: none;
   }
 

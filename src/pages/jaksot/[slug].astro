@@ -119,7 +119,29 @@ const jsonLd = {
     <section class="wrap" aria-labelledby="tassa-jaksossa">
       <div class="head"><span class="label no">{no("tassa")}</span><h2 id="tassa-jaksossa">Tässä jaksossa</h2></div>
       <div class="body grid">
-        <p class="desc">{e.description}</p>
+        <div class="intro">
+          <p class="desc">{e.description}</p>
+          {
+            e.mentions?.length ? (
+              <aside class="mentions" aria-labelledby="mainittu">
+                <p class="label" id="mainittu">Jaksossa mainittu</p>
+                <ul>
+                  {e.mentions.map((m) => (
+                    <li>
+                      <a class="mention" href={m.href} rel="noopener">
+                        <span class="mention-title">{m.title}</span>
+                        <span class="dim">{new URL(m.href).host}</span>
+                        <span class="arrow" aria-hidden="true">→</span>
+                      </a>
+                      <p>{m.text}</p>
+                      {m.notes?.length ? <p class="dim">{m.notes.join(" ")}</p> : null}
+                    </li>
+                  ))}
+                </ul>
+              </aside>
+            ) : null
+          }
+        </div>
         {
           e.chapters ? (
             <ol class="topics chapters">
@@ -309,10 +331,58 @@ const jsonLd = {
     row-gap: 48px;
   }
 
-  .desc {
+  .intro {
     grid-column: 1 / span 5;
+  }
+
+  .desc {
+    margin: 0;
     font-size: var(--t-lead);
     line-height: 1.4;
+  }
+
+  /* Links promised in the episode, under its description. */
+  .mentions {
+    margin-top: 32px;
+    padding: 16px 20px 18px;
+    border: 1px solid var(--rule);
+  }
+
+  .mentions ul {
+    padding: 0;
+    margin: 10px 0 0;
+    list-style: none;
+  }
+
+  .mentions li + li {
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid var(--rule);
+  }
+
+  .mention {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: baseline;
+    gap: 12px;
+    text-decoration: none;
+  }
+
+  .mention-title {
+    font-size: var(--t-lead);
+  }
+
+  .mention .arrow {
+    font-size: var(--t-lead);
+  }
+
+  .mention:hover .dim {
+    color: inherit;
+    opacity: 0.55;
+  }
+
+  .mentions li p {
+    margin: 8px 0 0;
   }
 
   .topics {
@@ -581,7 +651,7 @@ const jsonLd = {
   }
 
   @media (max-width: 900px) {
-    .desc,
+    .intro,
     .topics,
     .note,
     .fixes,

@@ -101,7 +101,15 @@ export function episodeMarkdown(e: Episode, { withTranscript = true } = {}) {
 > ${e.description}
 
 ${facts(e)}
+${
+  e.mentions?.length
+    ? `
+## Jaksossa mainittu
 
+${e.mentions.map((m) => `- [${m.title}](${m.href}): ${[m.text, ...(m.notes ?? [])].join(" ")}`).join("\n")}
+`
+    : ""
+}
 ## Aiheet
 
 ${e.topics.map((t) => `- ${t}`).join("\n")}

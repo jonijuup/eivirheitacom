@@ -22,6 +22,8 @@ export type Episode = {
   chapters?: { time: number; title: string }[];
   /** Subtitles in content/transcripts/, used as the transcript. */
   transcript?: string;
+  /** Things made or promised in the episode, linked at the top of its page. */
+  mentions?: { title: string; href: string; text: string; notes?: string[] }[];
   /** Per-episode links; a platform left out falls back to the show's link. */
   links?: Partial<Record<"spotify" | "apple" | "youtube", string>>;
 };
@@ -82,6 +84,14 @@ export const EPISODES: Episode[] = [
       { time: 1737, title: "Outro" },
     ],
     transcript: "04.srt",
+    mentions: [
+      {
+        title: "Magball",
+        href: "https://magball.netlify.app/",
+        text: "Jakson alussa puhuttu peli, jota testattiin lasten kanssa.",
+        notes: ["Testattu vain Chromella.", "Vaatii hiiren."],
+      },
+    ],
     links: {
       spotify: "https://open.spotify.com/episode/5KcBmsdx9i0jpqOEWq5Utl",
       apple: "https://podcasts.apple.com/fi/podcast/jakso-4-pelej%C3%A4-joita-kukaan-ei-pelaa/id6819228625?i=1000808543855",
