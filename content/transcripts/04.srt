@@ -1,0 +1,2770 @@
+1
+00:00:00,010 --> 00:00:00,410
+Mutta
+
+2
+00:00:00,410 --> 00:00:03,450
+pitää muistaa, että on ihan
+tolkuton määrä pelejä,
+
+3
+00:00:03,450 --> 00:00:05,210
+mitä kukaan ei ole pelannut.
+
+4
+00:00:05,210 --> 00:00:08,630
+On ja semmoisia, mitä on ihan
+käsin veistelty ja tehty
+
+5
+00:00:08,630 --> 00:00:11,520
+rakkaudella, mitä kukaan
+ei myöskään halua pelata.
+
+6
+00:00:11,520 --> 00:00:13,130
+Mikä on CRUD?
+
+7
+00:00:13,780 --> 00:00:16,600
+Create, Read, Update, Delete.
+
+8
+00:00:16,600 --> 00:00:21,350
+Eli perusoperaatioita, mitä voidaan
+tehdä tietokoneella eläville
+
+9
+00:00:21,818 --> 00:00:24,098
+Ootteko te maistaneet sitä
+salmiakkimaksalaatikkoa?
+
+10
+00:00:24,098 --> 00:00:25,798
+Kyllä. Mä en uskaltanut.
+
+11
+00:00:25,798 --> 00:00:29,018
+Mun on pitänyt maistaa,
+mutta mä en ole vielä...
+
+12
+00:00:29,018 --> 00:00:29,418
+Se oli
+
+13
+00:00:29,418 --> 00:00:32,818
+aika raju elämys.
+
+14
+00:00:32,818 --> 00:00:33,258
+Mä
+
+15
+00:00:33,258 --> 00:00:35,598
+luulin aluksi, että
+se oli joku AI-slop.
+
+16
+00:00:35,598 --> 00:00:36,038
+Mäkin
+
+17
+00:00:36,038 --> 00:00:36,938
+luulin, että se oli jotain
+
+18
+00:00:36,938 --> 00:00:39,758
+sloppia. Yksi kaveri kysyi,
+että oliko tuo generoitu,
+
+19
+00:00:39,758 --> 00:00:41,600
+kun mä pistin kuvan
+
+20
+00:00:41,600 --> 00:00:44,760
+Silloin oli myöskin aikoinaan,
+kun oli Ruby on Rails ja sitten
+
+21
+00:00:44,760 --> 00:00:46,990
+oli COBOL on Cogs.
+
+22
+00:00:47,645 --> 00:00:48,950
+Naurattaa monesta syystä.
+
+23
+00:00:48,950 --> 00:00:51,330
+Jos sulla on pieni yritys,
+
+24
+00:00:51,330 --> 00:00:55,810
+niin jos sä mokaat tuommoisen
+pankin systeemin konvertoinnin,
+
+25
+00:00:55,810 --> 00:00:57,480
+niin tulee itku,
+
+26
+00:01:12,593 --> 00:01:16,633
+Mutta ihan siis pakko kysyä
+tästä pelien promptaamisesta.
+
+27
+00:01:16,633 --> 00:01:21,773
+Mä oon miettinyt tätä vaan,
+
+28
+00:01:21,773 --> 00:01:27,553
+että onko se ajanviettoa sille,
+
+29
+00:01:27,553 --> 00:01:31,873
+joka promptaa niitä vai
+tekeekö niitä pelejä oikeasti,
+
+30
+00:01:31,873 --> 00:01:33,553
+että joku muu pelaisi niitä?
+
+31
+00:01:33,553 --> 00:01:35,213
+Vai
+
+32
+00:01:35,213 --> 00:01:38,033
+onko se pelin tekeminen nykyään?
+
+33
+00:01:38,033 --> 00:01:39,873
+siis tätä mä just haen.
+
+34
+00:01:39,873 --> 00:01:43,033
+Koska olen katsonut vaan,
+kun jengi julkaisee niitä,
+
+35
+00:01:43,033 --> 00:01:44,153
+että mä tein tämmöisen pelin.
+
+36
+00:01:44,153 --> 00:01:45,453
+Ja siis ne näyttää semmoiselta,
+
+37
+00:01:45,453 --> 00:01:48,683
+että mä en haluaisi
+pelata tommoista peliä.
+
+38
+00:01:49,100 --> 00:01:51,420
+Mä luulen, että iso osa
+näistä on semmoisia,
+
+39
+00:01:51,420 --> 00:01:52,820
+että mä pystyin tähän,
+
+40
+00:01:52,820 --> 00:01:55,700
+koska aikaisemmin se
+kynnys oli niin valtava.
+
+41
+00:01:55,700 --> 00:01:58,260
+Mutta sitten kun olen itsekin
+tässä nyt veivannut jo tosi
+
+42
+00:01:58,260 --> 00:02:00,980
+pitkään kaikenlaisia, niin
+nyt se oma kynnys on se,
+
+43
+00:02:00,980 --> 00:02:02,760
+että mä haluan tehdä
+jotain, mitä mä pelaisin.
+
+44
+00:02:02,760 --> 00:02:05,700
+Ja erityisesti semmoisia,
+mitä mun lapset pelaa.
+
+45
+00:02:05,700 --> 00:02:12,000
+Niin. Meillä oli tiukkaa
+vääntöä poikien kanssa,
+
+46
+00:02:12,000 --> 00:02:13,560
+kun mä tein ekan proton siitä,
+
+47
+00:02:13,560 --> 00:02:17,000
+ja sit molemmat sai vuorotellen
+käydä vähän pelaamassa ja
+
+48
+00:02:17,000 --> 00:02:19,840
+antamassa vähän
+feedbackkeja, mikä toimii,
+
+49
+00:02:19,840 --> 00:02:21,160
+ja sit naureskeltiin,
+
+50
+00:02:21,160 --> 00:02:26,000
+kun tietokoneen AI jäi
+jumittamaan jonnekin maalille,
+
+51
+00:02:26,000 --> 00:02:28,920
+ja sit vähän korjailtiin bugeja,
+
+52
+00:02:28,920 --> 00:02:32,210
+ja sit tuli heiltäkin ideoita,
+että tässä olisi kiva,
+
+53
+00:02:32,740 --> 00:02:35,520
+juttuja ja kaikkea. Niin
+se oli tosi hauska,
+
+54
+00:02:35,520 --> 00:02:38,950
+eikä sen ollut tarkoituksenakaan,
+että tekee jotain
+
+55
+00:02:39,860 --> 00:02:41,960
+seuraavaa Angry
+Birdsia tai mitä vaan.
+
+56
+00:02:41,960 --> 00:02:43,650
+Se oli vaan semmoinen, että
+
+57
+00:02:44,020 --> 00:02:46,800
+hauskaa yhdessä, plus että sitä
+oli oikeasti hauska pelata.
+
+58
+00:02:46,800 --> 00:02:48,930
+Mä jumituin siihen itekin.
+
+59
+00:02:49,040 --> 00:02:51,110
+Se koko syy, miksi
+
+60
+00:02:51,160 --> 00:02:54,800
+tämänkin pelin, mä voin sen
+linkata tänne show notesiin.
+
+61
+00:02:54,800 --> 00:02:56,820
+Mua kiinnostaa, koska
+tämä on just se,
+
+62
+00:02:56,820 --> 00:03:00,020
+että nyt sulla on tämmöinen hyvä
+kokemus ja se on ollut yhdessä
+
+63
+00:03:00,020 --> 00:03:01,260
+tekemistä ja tämmöistä.
+
+64
+00:03:01,260 --> 00:03:02,720
+Mä ymmärrän ton ihan täysin.
+
+65
+00:03:02,720 --> 00:03:06,340
+Mutta just se, että mitä
+mieltä mä siittoon sitten.
+
+66
+00:03:06,340 --> 00:03:08,160
+Sille ei ole varmaan
+mitään merkitystä,
+
+67
+00:03:08,160 --> 00:03:10,740
+koska aikaisemmin sillä oli,
+
+68
+00:03:10,740 --> 00:03:13,640
+koska sen pelin tekeminen
+oli niin iso investointi,
+
+69
+00:03:13,640 --> 00:03:15,620
+että sitten oli pakko
+tehdä ehkä semmoinen,
+
+70
+00:03:15,620 --> 00:03:17,860
+että sitä joku muukin käyttää.
+
+71
+00:03:17,860 --> 00:03:20,120
+Harvat teki vaan
+itselleen pelejä silloin.
+
+72
+00:03:20,120 --> 00:03:24,540
+Toki varmaan monet indie-devaajat
+varmaan tekee rakkaudesta
+
+73
+00:03:24,540 --> 00:03:27,000
+lajiin, että siitähän ne
+hyvät pelit tuleekin,
+
+74
+00:03:27,000 --> 00:03:28,260
+että sä teet peliä itsellesi.
+
+75
+00:03:28,260 --> 00:03:28,660
+Mutta
+
+76
+00:03:28,660 --> 00:03:31,700
+pitää muistaa, että on ihan
+tolkuton määrä pelejä,
+
+77
+00:03:31,700 --> 00:03:33,460
+mitä kukaan ei ole pelannut.
+
+78
+00:03:33,460 --> 00:03:36,880
+On ja semmoisia, mitä on ihan
+käsin veistelty ja tehty
+
+79
+00:03:36,880 --> 00:03:39,900
+rakkaudella, mitä kukaan
+ei myöskään halua pelata.
+
+80
+00:03:39,900 --> 00:03:40,920
+Ei,
+
+81
+00:03:40,920 --> 00:03:42,630
+ei, ei.
+
+82
+00:03:43,160 --> 00:03:46,400
+Tämä ei ollut nyt tavallaan
+se, mua lähinnä kiinnostaa se,
+
+83
+00:03:46,400 --> 00:03:51,100
+että pelin tekijän vinkkelistä,
+niin onko se enemmän sitä,
+
+84
+00:03:51,100 --> 00:03:55,320
+että se on sulle merkityksellistä
+tekemistä ja sille ei ole niin
+
+85
+00:03:55,320 --> 00:03:58,260
+iso merkitys, että
+tykkääkö joku muu siitä,
+
+86
+00:03:58,260 --> 00:03:59,620
+kun se on ollut sulle kokemus,
+
+87
+00:03:59,620 --> 00:04:01,860
+jonka sä oot voinut
+antaa itsellesi nyt.
+
+88
+00:04:01,860 --> 00:04:02,440
+Niin mä oon.
+
+89
+00:04:02,440 --> 00:04:04,940
+Ja sit se on myös
+varmasti kokemus,
+
+90
+00:04:04,940 --> 00:04:06,620
+mitä ei ole aikaisemmin voinut.
+
+91
+00:04:06,620 --> 00:04:09,100
+Kyllä. Niin, täsmälleen näin.
+
+92
+00:04:09,100 --> 00:04:13,400
+Ja tässä on nyt muutamia erilaisia
+peliliitännäisiä projekteja,
+
+93
+00:04:13,400 --> 00:04:15,400
+joita on vapaa-ajallaan touhunnut.
+
+94
+00:04:15,400 --> 00:04:19,220
+Niin mä huomaan, että niissä on
+semmoista vähän niin kuin samaa,
+
+95
+00:04:19,220 --> 00:04:23,720
+että jos mä oon myös alkanut
+maalaamaan vesiväreillä,
+
+96
+00:04:23,720 --> 00:04:27,750
+niin vaikutellen ihan vaan, että
+pääsee irti vähän koneista,
+
+97
+00:04:28,260 --> 00:04:30,470
+ja virittelemään vanhoja taitoja.
+
+98
+00:04:30,800 --> 00:04:32,460
+Siinä on vähän niin kuin sama,
+
+99
+00:04:32,460 --> 00:04:34,400
+kun sä teet jotain
+tällaista peliprojektia,
+
+100
+00:04:34,400 --> 00:04:38,380
+että sulla on vaan joku
+tämmöinen oma maailma,
+
+101
+00:04:38,380 --> 00:04:40,480
+mihin sä voit uppoutua
+ja se on vaan sulle.
+
+102
+00:04:40,480 --> 00:04:43,640
+Että sä tavallaan, sä teet
+vaan itsellesi jotain,
+
+103
+00:04:43,640 --> 00:04:46,400
+luot jotain uutta ja sit sä
+voit miettiä niitä ongelmia
+
+104
+00:04:46,400 --> 00:04:48,460
+tavallaan rauhassa.
+
+105
+00:04:48,460 --> 00:04:49,420
+Vesivärejä kun tekee,
+
+106
+00:04:49,420 --> 00:04:51,760
+niin sä mietit semmoisia
+mikro-ongelmia,
+
+107
+00:04:51,760 --> 00:04:54,720
+koska sun pitää siinä hetkessä
+tehdä paljon valintoja ennen kuin
+
+108
+00:04:54,720 --> 00:04:58,800
+se vesi kuivuu. Se on sellainen
+lyhyt intensiivinen prosessi ja
+
+109
+00:04:58,800 --> 00:05:01,360
+se on kiva, koska sinun ei
+tarvitse olla välttämättä hirveän
+
+110
+00:05:01,360 --> 00:05:05,940
+tarkka siinä. Siinä on paljon
+samankaltaisuuksia kuin vaikka jos
+
+111
+00:05:05,940 --> 00:05:08,440
+teet peliä, niin se on sellainen,
+että nyt tuli tämmöinen,
+
+112
+00:05:08,440 --> 00:05:10,360
+mitä se toimisiko
+tuossa tuommoinen.
+
+113
+00:05:10,360 --> 00:05:12,260
+Sitten sinulle tulee taas joku
+idea ja sitten käyt jossain
+
+114
+00:05:12,260 --> 00:05:13,780
+kävelyllä sitä tsekailua.
+
+115
+00:05:13,780 --> 00:05:15,340
+Ei hitto, mutta, se
+olisi muuten hauska,
+
+116
+00:05:15,340 --> 00:05:16,900
+toimisiko sellainen mekaniikka.
+
+117
+00:05:16,900 --> 00:05:20,620
+Se on vaan tosi kiva uppoutua
+johonkin tuommoiseen problem
+
+118
+00:05:20,620 --> 00:05:23,760
+spaceen, missä ei tarvitse
+olla mitään kaupallista.
+
+119
+00:05:23,760 --> 00:05:26,100
+mekin ollaan niin hyvällä siellä,
+
+120
+00:05:26,100 --> 00:05:29,180
+että onko sitä kaupallisesti
+järkevää ja mietitään asiakkaiden
+
+121
+00:05:29,180 --> 00:05:31,520
+puolesta, että miten tämä toimii,
+
+122
+00:05:31,520 --> 00:05:35,000
+että saadaan semmoisten
+bisnessääntöjen ja markkinatoimien ja
+
+123
+00:05:35,000 --> 00:05:36,960
+kaikkien ristitulessa koko ajan.
+
+124
+00:05:36,960 --> 00:05:37,120
+Joo
+
+125
+00:05:37,120 --> 00:05:41,660
+ja sitten se on kiva
+ratkoa, kun tekee pelejä,
+
+126
+00:05:41,660 --> 00:05:42,760
+niin siellä tulee ongelmia,
+
+127
+00:05:42,760 --> 00:05:47,550
+mitä nyt monesti tekee
+jotain perus-CRUD-äppejä ja
+
+128
+00:05:47,980 --> 00:05:48,960
+käyttöliittymiä ja muuta,
+
+129
+00:05:48,960 --> 00:05:52,110
+niin sitten siellä on ihan eri
+ongelmat siellä pelimaailmassa.
+
+130
+00:05:53,060 --> 00:05:54,900
+Mä kanssa teen jotain autopeliä,
+
+131
+00:05:54,900 --> 00:05:58,200
+ja sitten aloin miettimään,
+että miten joku jousitus toimii.
+
+132
+00:05:58,200 --> 00:06:01,760
+Se on ihan erilainen ongelma
+kuin joku CRUDin tekeminen,
+
+133
+00:06:01,760 --> 00:06:06,680
+tai tietokantamigraatiot, tai
+miten joku perusrajapinta toimii.
+
+134
+00:06:06,680 --> 00:06:08,020
+Haluatko kumpi nopeasti?
+
+135
+00:06:08,020 --> 00:06:09,630
+Mikä on CRUD?
+
+136
+00:06:10,280 --> 00:06:13,100
+Create, Read, Update, Delete.
+
+137
+00:06:13,100 --> 00:06:14,800
+Eli perusoperaatioita,
+
+138
+00:06:14,800 --> 00:06:18,180
+mitä voidaan tehdä tietokoneella
+eläville otuksille.
+
+139
+00:06:18,180 --> 00:06:19,110
+Kyllä.
+
+140
+00:06:19,440 --> 00:06:22,970
+Hyvin pitkälti siis se,
+mitä SaaS oli ennen.
+
+141
+00:06:23,140 --> 00:06:24,020
+Kyllä.
+
+142
+00:06:24,020 --> 00:06:26,420
+No, taustalla vieläkin.
+
+143
+00:06:26,420 --> 00:06:27,580
+Kyllä, kyllä.
+
+144
+00:06:27,580 --> 00:06:29,280
+Mutta siis hyvin
+pitkälti se tavallaan,
+
+145
+00:06:29,280 --> 00:06:32,620
+että se oli myös vaikeaa, koska
+sitä joutui käsin tekemään.
+
+146
+00:06:32,620 --> 00:06:35,640
+Sitä ei kukaan vaan sitten lähtenyt
+tuosta noin vaan rakentamaan
+
+147
+00:06:35,640 --> 00:06:40,110
+CRUD-äppejä, koska nythän niitä
+CRUD-äppejä voi promptata.
+
+148
+00:06:40,400 --> 00:06:42,540
+Railsillahan niitä
+oli helppo tehdä,
+
+149
+00:06:42,540 --> 00:06:46,840
+mutta niitäkään ei tehdä enää,
+kun DHH pisti vähän uutta...
+
+150
+00:06:46,840 --> 00:06:50,300
+Rustilla. Mutta
+vauhtii sen keynoten.
+
+151
+00:06:50,300 --> 00:06:52,810
+Katoitteko te sen keynoten?
+
+152
+00:06:52,880 --> 00:06:55,560
+Oliko se RubyConfista vai RailsConfista?
+
+153
+00:06:55,560 --> 00:06:58,240
+Joo, taisi olla. Mä näin jonkun klipin siitä.
+
+154
+00:06:58,240 --> 00:06:59,820
+En ole koko pätkää katsonut.
+
+155
+00:06:59,820 --> 00:07:00,720
+Joo, se on. Oliko
+
+156
+00:07:00,720 --> 00:07:02,540
+se tämä puheenvuoro siitä,
+
+157
+00:07:02,540 --> 00:07:05,840
+että software developmentin
+aika on nyt ohi?
+
+158
+00:07:05,840 --> 00:07:09,400
+Ohi, kyllä. Ja arvostetaan niitä
+hetkiä ja muistellaan lämmöllä
+
+159
+00:07:09,400 --> 00:07:13,140
+sitä, kun tehtiin koodia ja
+saatiin siitä hyviä fiiliksiä ja
+
+160
+00:07:13,140 --> 00:07:17,890
+ratkottiin ongelmia. Nyt siirrytään
+uuteen rooliin ja uusiin.
+
+161
+00:07:18,180 --> 00:07:19,960
+Joo, suurin piirtein.
+
+162
+00:07:19,960 --> 00:07:22,400
+Ja BTW, teen kaiken
+Rustilla nykyään.
+
+163
+00:07:22,400 --> 00:07:26,900
+Ja tämmönen, että joo, Rails on
+ihan ok varmaan myös, mutta...
+
+164
+00:07:26,900 --> 00:07:28,180
+Mutta
+
+165
+00:07:28,180 --> 00:07:30,280
+se on aika kovaa, koska no,
+
+166
+00:07:30,280 --> 00:07:33,490
+kaveri on kuitenkin
+Railsin alkuperäinen.
+
+167
+00:07:33,640 --> 00:07:36,740
+Joo, hän on Railsin
+alkuperäinen tekijä.
+
+168
+00:07:36,740 --> 00:07:37,810
+Niin.
+
+169
+00:07:37,980 --> 00:07:39,530
+No, P.
+
+170
+00:07:39,903 --> 00:07:43,903
+DHH stands for David
+Heinemeier Hansson.
+
+171
+00:07:43,903 --> 00:07:46,703
+Kyllä. Danish programmer,
+entrepreneur,
+
+172
+00:07:46,703 --> 00:07:49,383
+author and a race car driver.
+
+173
+00:07:49,383 --> 00:07:50,263
+Kyllä.
+
+174
+00:07:50,263 --> 00:07:52,343
+Tunnettu hot takeistaan.
+
+175
+00:07:52,343 --> 00:07:53,713
+Kyllä.
+
+176
+00:07:54,223 --> 00:07:56,463
+Monipuolisista
+internet-mielipiteistä.
+
+177
+00:07:56,463 --> 00:07:57,503
+Kyllä.
+
+178
+00:07:57,503 --> 00:08:02,323
+Hänellä on ollut aikanaan,
+tuli sieltä 37signalsilta,
+
+179
+00:08:02,323 --> 00:08:03,703
+mikä on siis hänen firmansa,
+
+180
+00:08:03,703 --> 00:08:05,803
+joka on myös rakentanut
+sen Basecampin.
+
+181
+00:08:05,803 --> 00:08:09,063
+Niiltä tuli tosi hyviä kirjoja
+aikanaan työelämästä ja sitten
+
+182
+00:08:09,063 --> 00:08:11,333
+modernista otteesta
+
+183
+00:08:11,463 --> 00:08:13,633
+tämmöisen tietotyön
+
+184
+00:08:14,643 --> 00:08:17,043
+Muistan hänet niiden
+kirjojen kautta.
+
+185
+00:08:17,043 --> 00:08:19,453
+Joo, kyllä.
+
+186
+00:08:20,315 --> 00:08:24,415
+Onko median kulutus muuttunut
+nyt, tuli kirjoista mieleen?
+
+187
+00:08:24,415 --> 00:08:26,835
+Tuleeko samalla tavalla luettua
+vai enemmän vai onko se
+
+188
+00:08:26,835 --> 00:08:28,975
+muuttunut se tapa miten lukee?
+
+189
+00:08:28,975 --> 00:08:31,955
+Vai onko se genret vaihtunut?
+
+190
+00:08:31,955 --> 00:08:34,165
+Kirjojen lukeminen.
+
+191
+00:08:34,935 --> 00:08:38,955
+Jotenkin mulla on aina semmoinen
+vaihteleva suhde kirjojen
+
+192
+00:08:38,955 --> 00:08:43,525
+lukemiseen. Mutta siis mä otin
+tuon P. G. Wodehousen Jeevesin.
+
+193
+00:08:43,595 --> 00:08:46,855
+Olisiko se ollut Thank You,
+Jeeves vai mikä mahtaa olla nyt
+
+194
+00:08:46,855 --> 00:08:49,825
+lukuun.
+
+195
+00:08:51,535 --> 00:08:57,055
+Kun käyttää päivät pitkät lukien
+semmoista tekoälysloppia,
+
+196
+00:08:57,055 --> 00:09:01,615
+ja sitten sä saat oikein laadukasta
+kirjallisuutta käteen ja sä
+
+197
+00:09:01,615 --> 00:09:04,865
+luet sitä, niin se
+on mahtava kokemus.
+
+198
+00:09:07,895 --> 00:09:10,415
+Kun kieltä käytetään oikein,
+
+199
+00:09:10,415 --> 00:09:13,195
+niin se on jotenkin
+niin mahtava väline,
+
+200
+00:09:13,195 --> 00:09:15,875
+ja sitä on siis niin ilo lukea.
+
+201
+00:09:15,875 --> 00:09:19,335
+Minun tekisi mieleen sanoa,
+että ihan sama fiilis.
+
+202
+00:09:19,335 --> 00:09:22,995
+Luen Dungeon Crawler
+Carl -nimistä kirjaa,
+
+203
+00:09:22,995 --> 00:09:29,375
+mikä on siis hyvin easy viihdettä.
+
+204
+00:09:29,375 --> 00:09:33,015
+Suosittelen kyllä, jos tykkää
+scifistä ja actionista ja haluaa
+
+205
+00:09:33,015 --> 00:09:36,755
+ripustaa aivot narikkaan
+päivän jälkeen.
+
+206
+00:09:36,755 --> 00:09:39,735
+En tiedä, onko se ehkä ihan
+noin kaunokirjallista,
+
+207
+00:09:39,735 --> 00:09:41,555
+mutta ymmärrän mitä ajat takaa.
+
+208
+00:09:41,555 --> 00:09:42,395
+Joo,
+
+209
+00:09:42,395 --> 00:09:45,975
+ja siis hän on kyllä, tämä Wodehouse
+on kyllä sanailun mestari.
+
+210
+00:09:45,975 --> 00:09:50,535
+Jos ei lukeminen kiinnostele,
+niin kattokaa se sarja,
+
+211
+00:09:50,535 --> 00:09:52,075
+se löytyy myös internetistä.
+
+212
+00:09:52,075 --> 00:09:55,385
+Siinä on Hugh Laurie
+ja Stephen Fry.
+
+213
+00:09:56,455 --> 00:09:57,865
+Klassikko.
+
+214
+00:09:58,115 --> 00:10:01,875
+Oma kulutus on kyllä hyvin pitkälti
+äänikirjojen parissa tällä
+
+215
+00:10:01,875 --> 00:10:03,025
+hetkellä.
+
+216
+00:10:03,335 --> 00:10:06,715
+Ja viime aikoina on
+jotenkin välttänyt kaikkea
+
+217
+00:10:06,715 --> 00:10:12,695
+faktakirjallisuutta. Jotain
+dekkareita tulee ehkä kulutettua.
+
+218
+00:10:12,695 --> 00:10:14,535
+Se on vaan hyvää vastapainoa.
+
+219
+00:10:14,535 --> 00:10:15,725
+Kyllä.
+
+220
+00:10:16,115 --> 00:10:19,355
+Olen huomannut, että tulee
+niin paljon työpäivän aikana,
+
+221
+00:10:19,355 --> 00:10:22,635
+että meillä kaikilla
+on tämä työympäristö,
+
+222
+00:10:22,635 --> 00:10:24,155
+jonne pitää oppia uutta.
+
+223
+00:10:24,155 --> 00:10:25,655
+Se on vähän kuin reflekti.
+
+224
+00:10:25,655 --> 00:10:29,835
+On varmaan sanottu, että joka
+päivä tarttuu jotain pientä uutta
+
+225
+00:10:29,835 --> 00:10:32,595
+tai kyseenalaistaa jotain vanhaa tapaa,
+
+226
+00:10:32,595 --> 00:10:34,745
+miten on tehnyt asioita.
+
+227
+00:10:35,155 --> 00:10:37,655
+Niin sitten jotenkin
+siihen vastapainoksi.
+
+228
+00:10:37,655 --> 00:10:40,955
+Ainakin huomannut, kun se
+intensiteetti on kasvanut niin paljon,
+
+229
+00:10:40,955 --> 00:10:43,545
+niin sitten kaipaa semmoista
+vähän niin kuin hömppää.
+
+230
+00:10:44,495 --> 00:10:49,975
+Just eilen katsoin, mikä se
+oli, Culinary Class Wars,
+
+231
+00:10:49,975 --> 00:10:53,515
+semmoinen korealainen
+kokkausohjelma,
+
+232
+00:10:53,515 --> 00:10:55,015
+missä eliminoidaan kokkeja.
+
+233
+00:10:55,015 --> 00:10:56,235
+Mä olin vaan silleen,
+
+234
+00:10:56,235 --> 00:10:57,425
+että.
+
+235
+00:10:57,955 --> 00:11:01,895
+Join vähän sokeritonta limsaa,
+ja olin, että nyt on hyvä olla.
+
+236
+00:11:01,895 --> 00:11:04,755
+No niin. Nyt on just
+tämmöistä sopivaa,
+
+237
+00:11:04,755 --> 00:11:07,575
+että on vähän semmoista
+oikea tekemistä.
+
+238
+00:11:07,575 --> 00:11:11,365
+Toki siinä tulee hirveä nälkä,
+kun sitä katsoo, mutta...
+
+239
+00:11:11,835 --> 00:11:14,615
+Joo, siis ruokavideot
+on oikein kivoja.
+
+240
+00:11:14,615 --> 00:11:17,015
+Mä oon katsonut myös
+paljon Aasiasta tämmöisiä,
+
+241
+00:11:17,015 --> 00:11:19,965
+että käydään jossain niissä
+
+242
+00:11:20,975 --> 00:11:22,385
+tämmöisissä
+
+243
+00:11:24,495 --> 00:11:25,905
+teppanyaki-paikoissa,
+
+244
+00:11:26,235 --> 00:11:30,575
+oli yksi tämmöinen just paikka,
+missä oli semmoinen tyyppi,
+
+245
+00:11:30,575 --> 00:11:31,895
+joka siis se oli oikeasti,
+
+246
+00:11:31,895 --> 00:11:34,955
+tuli mieleen ihan Koistinen
+tuosta Kummelista,
+
+247
+00:11:34,955 --> 00:11:36,535
+kun tämä on Ei virheitä -podcast,
+
+248
+00:11:36,535 --> 00:11:40,355
+niin siis se kikkaili niiden
+ruokailuvälineiden ja kaiken
+
+249
+00:11:40,355 --> 00:11:42,355
+kanssa silleen, että
+kohta napsahtaa,
+
+250
+00:11:42,355 --> 00:11:44,895
+mutta ei se napsahtanut siitä.
+
+251
+00:11:44,895 --> 00:11:46,495
+Se ei ollut aito Koistinen.
+
+252
+00:11:46,495 --> 00:11:47,295
+Se ei ollut.
+
+253
+00:11:47,295 --> 00:11:48,475
+Toi on kyllä parasta,
+
+254
+00:11:48,475 --> 00:11:52,495
+että katsoo YouTubesta tai
+Netflixistä tai ruokaohjelmaa ja
+
+255
+00:11:52,495 --> 00:11:54,525
+sitten syö jotain maksalaatikkoa.
+
+256
+00:11:54,735 --> 00:11:57,015
+Ootteko te maistaneet sitä
+salmiakkimaksalaatikkoa?
+
+257
+00:11:57,015 --> 00:11:58,715
+Kyllä. Mä en uskaltanut.
+
+258
+00:11:58,715 --> 00:12:01,935
+Mun on pitänyt maistaa,
+mutta mä en ole vielä...
+
+259
+00:12:01,935 --> 00:12:02,335
+Se oli
+
+260
+00:12:02,335 --> 00:12:05,735
+aika raju elämys.
+
+261
+00:12:05,735 --> 00:12:06,175
+Mä
+
+262
+00:12:06,175 --> 00:12:08,515
+luulin aluksi, että
+se oli joku AI-slop.
+
+263
+00:12:08,515 --> 00:12:08,955
+Mäkin
+
+264
+00:12:08,955 --> 00:12:09,855
+luulin, että se oli jotain
+
+265
+00:12:09,855 --> 00:12:12,675
+sloppia. Yksi kaveri kysyi,
+että oliko tuo generoitu,
+
+266
+00:12:12,675 --> 00:12:14,455
+kun mä pistin kuvan annoksesta.
+
+267
+00:12:14,455 --> 00:12:16,785
+Se on aika rajun näköistä tavaraa.
+
+268
+00:12:17,455 --> 00:12:20,495
+Maksalaatikko on, mutta se on
+vähän vielä semmoista tummempaa
+
+269
+00:12:20,495 --> 00:12:21,565
+vielä.
+
+270
+00:12:21,615 --> 00:12:22,905
+Joo.
+
+271
+00:12:24,475 --> 00:12:26,035
+Kyllä se kannattaa kokea,
+
+272
+00:12:26,035 --> 00:12:28,135
+mutta ei se mikään
+
+273
+00:12:28,135 --> 00:12:30,585
+uusi klassikko muodostunut.
+
+274
+00:12:32,955 --> 00:12:36,535
+Mietin vaan, että tämä
+kirjakysymys tuli sitä kautta,
+
+275
+00:12:36,535 --> 00:12:39,975
+että kun työn luonne on
+muuttunut niin paljon,
+
+276
+00:12:39,975 --> 00:12:42,315
+että miten päivän aikana, minusta tuntuu,
+
+277
+00:12:42,315 --> 00:12:44,335
+että se intensiteetti on
+koko ajan vaan kasvanut.
+
+278
+00:12:44,335 --> 00:12:48,355
+Ainahan me ollaan tehty
+tavallaan aivotyön kannalta
+
+279
+00:12:48,355 --> 00:12:50,315
+intensiivistä hommaa,
+mutta luulen,
+
+280
+00:12:50,315 --> 00:12:53,595
+että se on se jatkuva
+kontekstin switchailu,
+
+281
+00:12:53,595 --> 00:12:55,895
+mikä tekee nykyään
+vielä enemmän sitä.
+
+282
+00:12:55,895 --> 00:12:57,255
+Kyllä.
+
+283
+00:12:57,255 --> 00:12:59,395
+Mikä teidän fiilis on?
+
+284
+00:12:59,395 --> 00:12:59,955
+Mua
+
+285
+00:12:59,955 --> 00:13:02,135
+huvittaa tää nykytilanne,
+
+286
+00:13:02,135 --> 00:13:04,155
+kun devaajathan on
+ollut tunnettu siitä,
+
+287
+00:13:04,155 --> 00:13:06,995
+että aina kritisoineet kontekstin switchaamista,
+
+288
+00:13:06,995 --> 00:13:08,075
+kuinka vaikeaa se on.
+
+289
+00:13:08,075 --> 00:13:13,175
+Ja nyt yhtäkkiä niillä on joku
+neljä Claude Code -instanssia
+
+290
+00:13:13,175 --> 00:13:15,375
+menemässä ja parhaillaan
+samaan aikaan.
+
+291
+00:13:15,375 --> 00:13:17,775
+Ja se ei ole yhtäkkiä
+mikään ongelma.
+
+292
+00:13:17,775 --> 00:13:19,595
+Niin. Aikaisemmin aina kaikki,
+
+293
+00:13:19,595 --> 00:13:21,595
+musta tuntuu että tosi
+moni on valittanut siitä,
+
+294
+00:13:21,595 --> 00:13:22,995
+että häiritsee se,
+
+295
+00:13:22,995 --> 00:13:26,075
+että sä joudut vaihtamaan
+vaikka projektia kesken päivän.
+
+296
+00:13:26,075 --> 00:13:29,445
+Niin. Mutta nyt se ei
+ole yhtäkkiä ongelma.
+
+297
+00:13:29,595 --> 00:13:32,275
+Toisaalta sinun ei tarvitse
+uppoutua samalla tavalla.
+
+298
+00:13:32,275 --> 00:13:32,475
+Niin,
+
+299
+00:13:32,475 --> 00:13:33,615
+siis nimenomaan minusta tuntuu,
+
+300
+00:13:33,615 --> 00:13:37,435
+että se on just se
+syvyys, ajatuksen syvyys,
+
+301
+00:13:37,435 --> 00:13:38,775
+mihin täytyy uppoutua.
+
+302
+00:13:38,775 --> 00:13:42,395
+Hyvin pitkälti sitä pystyy nykyään
+kuvailemaan sen ongelman ja
+
+303
+00:13:42,395 --> 00:13:45,405
+antaa sitten Clauden syventyä siihen.
+
+304
+00:13:47,335 --> 00:13:49,255
+Minä olen itse nyt
+ratkaissut sitä silleen,
+
+305
+00:13:49,255 --> 00:13:52,315
+että ennen minulla oli
+rinnakkain niitä kuusi siinä.
+
+306
+00:13:52,315 --> 00:13:55,785
+Nyt olen ottanut kaksi ikkunaa
+ja minulla on kolme molemmissa.
+
+307
+00:13:56,515 --> 00:13:57,875
+Lifehack.
+
+308
+00:13:57,875 --> 00:14:00,145
+Vinkkinä näin.
+
+309
+00:14:01,575 --> 00:14:05,875
+Se kävi vahingossa.
+Mulla oli ne rinnakkain.
+
+310
+00:14:05,875 --> 00:14:07,955
+Mä ajattelin, että tähän pitää.
+
+311
+00:14:07,955 --> 00:14:09,435
+Tämä on vähän kuin side quest.
+
+312
+00:14:09,435 --> 00:14:14,555
+Mä avaan toisen ikkunan, tmuxissa vaan uuden ikkunan siihen.
+
+313
+00:14:14,555 --> 00:14:17,275
+Sitten mä kävin sinne ja
+lisäsin toisen samanlaisen side
+
+314
+00:14:17,275 --> 00:14:19,735
+questin. Mä ajattelin, että
+tämä on ihan näppärää.
+
+315
+00:14:19,735 --> 00:14:23,115
+Mulla on tavallaan main quest
+tai ne perusjutut siinä.
+
+316
+00:14:23,115 --> 00:14:24,675
+Sitten mulla on
+side quest -ikkuna,
+
+317
+00:14:24,675 --> 00:14:28,165
+jossa mä voin tehdä
+tutkimusta ja kaikkea muuta.
+
+318
+00:14:28,255 --> 00:14:30,815
+Tuo on kyllä mahtava
+toi side quest homma,
+
+319
+00:14:30,815 --> 00:14:32,555
+kun niitä voi ampua vaan menemään.
+
+320
+00:14:32,555 --> 00:14:33,955
+Niin, kyllä.
+
+321
+00:14:33,955 --> 00:14:40,155
+Jos puhutaan luovuudesta ja
+
+322
+00:14:40,155 --> 00:14:44,595
+designistä ja tämän tyyppisistä
+asioista tekoälyn aikakaudella,
+
+323
+00:14:44,595 --> 00:14:46,715
+mun mielestä se suurin
+voima on siinä,
+
+324
+00:14:46,715 --> 00:14:49,555
+että sä pystyt tekemään
+niin paljon kokeiluja.
+
+325
+00:14:49,555 --> 00:14:53,975
+Siinä, missä ennen sulla on ollut
+joku idea ja sun on täytynyt
+
+326
+00:14:53,975 --> 00:14:57,275
+omistautua sille idealle
+täysin, mikä sulla on,
+
+327
+00:14:57,275 --> 00:14:58,955
+koska ethän sä voi vaihtaa sitä,
+
+328
+00:14:58,955 --> 00:15:02,275
+että sä oot käyttänyt niinku,
+tehnyt vaikka jostain videoa,
+
+329
+00:15:02,275 --> 00:15:04,975
+niin sä oot tehnyt neljä minuuttia
+sitä videoa ja sitten ollut
+
+330
+00:15:04,975 --> 00:15:06,945
+silleen, että eihän tää ole hyvä.
+
+331
+00:15:08,110 --> 00:15:14,230
+Se, että sun on täytynyt
+omistautua sille valinnalle hyvin
+
+332
+00:15:14,230 --> 00:15:16,790
+nopeasti. Siinä missä nykyään
+sä voit olla silleen,
+
+333
+00:15:16,790 --> 00:15:19,190
+että mulla on hakuavaruus täällä.
+
+334
+00:15:19,190 --> 00:15:22,950
+Mä haluaisin tutkia kaikki eri
+vaihtoehdot ja sitten tavallaan
+
+335
+00:15:22,950 --> 00:15:24,210
+valita sieltä sen parhaan.
+
+336
+00:15:24,210 --> 00:15:27,050
+Niin kyllähän se mun mielestä
+tarkoittaa enemmänkin sitä,
+
+337
+00:15:27,050 --> 00:15:30,630
+että siitä designistä tulee
+parempaa näiden työkalujen avulla.
+
+338
+00:15:30,630 --> 00:15:33,390
+Koska sä pystyt
+katsomaan niin paljon,
+
+339
+00:15:33,390 --> 00:15:35,850
+sä pystyt katsomaan
+moneen eri suuntaan,
+
+340
+00:15:35,850 --> 00:15:38,460
+ennen kuin sä toteat,
+että tää se on.
+
+341
+00:15:39,587 --> 00:15:44,147
+Tuo on varmaan, eikö se ollut
+se Yann LeCunin joku määritelmä
+
+342
+00:15:44,147 --> 00:15:46,387
+älykkyydestä jossain yhteydessä.
+
+343
+00:15:46,387 --> 00:15:49,667
+Nyt on taas varmaan fact-checkit
+paukkuu taas siihen malliin.
+
+344
+00:15:49,667 --> 00:15:53,907
+Mutta oli mun mielestä, että
+kun nykyiset mallit että ei ole
+
+345
+00:15:53,907 --> 00:15:56,997
+kykeneväisiä etsimään ideoita.
+
+346
+00:15:57,307 --> 00:15:58,207
+Mun mielestä se,
+
+347
+00:15:58,207 --> 00:16:01,047
+mitä me jossain aikaisemmassakin
+jaksossa vähän koskettiin,
+
+348
+00:16:01,047 --> 00:16:01,827
+on tavallaan just se,
+
+349
+00:16:01,827 --> 00:16:04,587
+että voi katsoa niitä
+eri tavallaan polkuja,
+
+350
+00:16:04,587 --> 00:16:05,827
+mikä tämän voi ratkaista.
+
+351
+00:16:05,827 --> 00:16:08,247
+Puhuttiin reasoningista silloin.
+
+352
+00:16:08,247 --> 00:16:10,927
+Just se tavallaan
+searching for ideas,
+
+353
+00:16:10,927 --> 00:16:12,287
+mistä sä just puhut tuossa.
+
+354
+00:16:12,287 --> 00:16:15,947
+Sä teet juttuja, sä kokeilet
+ja katsot, mikä se on.
+
+355
+00:16:15,947 --> 00:16:16,267
+Mutta se
+
+356
+00:16:16,267 --> 00:16:17,987
+on vielä ihmisen rooli.
+
+357
+00:16:17,987 --> 00:16:20,367
+En tiedä, että tämä kehitys
+on niin valtavan nopea,
+
+358
+00:16:20,367 --> 00:16:23,407
+että silloin just pari
+viimeksi tehtiin se,
+
+359
+00:16:23,407 --> 00:16:24,847
+niin AGI tuli silloin,
+niin katsotaan,
+
+360
+00:16:24,847 --> 00:16:27,937
+tuleeko se ASI sitten ennen
+meidän seuraavaa jaksoa.
+
+361
+00:16:28,050 --> 00:16:30,690
+Amerikassahan
+puhutaan vain SI:stä.
+
+362
+00:16:30,690 --> 00:16:32,530
+Niin, nythän se joo, kyllä.
+
+363
+00:16:32,530 --> 00:16:34,430
+Super Intelligence.
+
+364
+00:16:34,430 --> 00:16:37,550
+Kyllä se joo. Ja tuli
+korkeimmalta taholta.
+
+365
+00:16:37,550 --> 00:16:39,990
+Kyllä, joo. No,
+mutta sillä mennään.
+
+366
+00:16:39,990 --> 00:16:42,120
+SpaceX SI.
+
+367
+00:16:42,590 --> 00:16:44,040
+Kyllä.
+
+368
+00:16:44,230 --> 00:16:46,250
+Pitäisikö meidän paketoida tähän?
+
+369
+00:16:46,250 --> 00:16:46,450
+Joo,
+
+370
+00:16:46,450 --> 00:16:49,390
+melkein paketoidaan. Kuulemme
+tässä samalla, kun peltit...
+
+371
+00:16:49,390 --> 00:16:49,910
+Ei paketoida
+
+372
+00:16:49,910 --> 00:16:52,880
+vielä. Puhutaan siitä
+vielä nopeasti.
+
+373
+00:16:53,430 --> 00:16:56,790
+Mikko kyseli tuossa
+ainakin joku päivä,
+
+374
+00:16:56,790 --> 00:17:02,290
+että miten me käytämme
+open source -kirjastoja,
+
+375
+00:17:02,290 --> 00:17:04,310
+vai käytämme me enää ollenkaan.
+
+376
+00:17:04,310 --> 00:17:06,770
+Nyt kun on kielimallit ja
+tekee jotain projektia,
+
+377
+00:17:06,770 --> 00:17:08,350
+niin onko helpompi
+vain promptata se,
+
+378
+00:17:08,350 --> 00:17:14,490
+se tavallaan joku kirjasto
+vai etsittekö vielä jotain
+
+379
+00:17:14,490 --> 00:17:17,330
+vaihtoehtoja itse verkosta.
+
+380
+00:17:17,330 --> 00:17:18,300
+Joo.
+
+381
+00:17:18,710 --> 00:17:22,730
+Oma kokemus on ainakin
+se, että no tuntuu,
+
+382
+00:17:22,730 --> 00:17:25,970
+että aika vähän tulee tai on
+nopeampi promptata itselleen
+
+383
+00:17:25,970 --> 00:17:28,490
+käyttöön joku kirjasto kuin se,
+
+384
+00:17:28,490 --> 00:17:30,710
+että alkaa käyttää aikaa
+siihen etsimiseen.
+
+385
+00:17:30,710 --> 00:17:33,960
+Joo. En tiedä, miten teillä menee.
+
+386
+00:17:34,862 --> 00:17:39,772
+Riippuu varmaan
+kompleksisuuden koosta.
+
+387
+00:17:40,622 --> 00:17:43,242
+Ja sitten siihen mihin
+käyttöön se tulee.
+
+388
+00:17:43,242 --> 00:17:46,302
+Jos on joku open source kirjasto,
+
+389
+00:17:46,302 --> 00:17:49,202
+mikä on valtavan kokoinen ja se
+kattaa kaikenlaisia juttuja.
+
+390
+00:17:49,202 --> 00:17:50,762
+Ja mulla on näin ohut se mun,
+
+391
+00:17:50,762 --> 00:17:54,542
+mä näytän tosi pientä osaa
+sormillani tällä hetkellä.
+
+392
+00:17:54,542 --> 00:17:58,182
+Jos on tosi pieni se
+slice, minkä tarviin,
+
+393
+00:17:58,182 --> 00:18:02,962
+niin tarviiko mun ottaa sellaista
+hirveän kokosta riippuvuutta
+
+394
+00:18:02,962 --> 00:18:04,872
+sinne mukaan. Bloattia.
+
+395
+00:18:05,082 --> 00:18:08,342
+Se on ainakin itsellä usein se...
+
+396
+00:18:08,342 --> 00:18:11,422
+Leikkuri siinä. Kyllä.
+
+397
+00:18:11,422 --> 00:18:15,642
+Mulla on vuosien varrella
+tullut kasa semmoisia
+
+398
+00:18:15,642 --> 00:18:19,442
+lempparikirjastoja, jotka mä
+nyt yleensä pyydän mukaan.
+
+399
+00:18:19,442 --> 00:18:22,882
+Ne on kyllä sen verran
+suosittuja suurin osa omassa
+
+400
+00:18:22,882 --> 00:18:26,702
+kategoriassaan, että Claude
+ne aika nopeasti osaa itsekin
+
+401
+00:18:26,702 --> 00:18:32,622
+ehdottaa. Mutta en mä enää
+
+402
+00:18:32,622 --> 00:18:35,402
+samalla tavalla, kun nythän
+se taisi lähteä siitä,
+
+403
+00:18:35,402 --> 00:18:39,382
+että Djangoon tuli joku uusi
+
+404
+00:18:39,382 --> 00:18:44,162
+Django Rest Frameworkin korvaaja,
+
+405
+00:18:44,162 --> 00:18:46,782
+vähän parempi versio siitä,
+
+406
+00:18:46,782 --> 00:18:49,522
+normaalisti olisin ollut
+silleen, että hei,
+
+407
+00:18:49,522 --> 00:18:54,452
+että mikäs homma, nyt olin vain
+silleen, että tuommoinen, okei.
+
+408
+00:18:55,142 --> 00:19:00,362
+Ja se tavallaan osin kertoo
+siitä ajatuksesta tai siis siitä
+
+409
+00:19:00,362 --> 00:19:05,462
+tavallaan irtautumisesta siitä
+softakehittäjän roolista enemmän
+
+410
+00:19:05,462 --> 00:19:11,822
+siihen siihen tavallaan
+projektin omistajaan,
+
+411
+00:19:11,822 --> 00:19:14,742
+tällaiseen manageriaaliseen
+ohjausrooliin,
+
+412
+00:19:14,742 --> 00:19:18,322
+mitä on nyt totta kai tehnyt
+teknologiajohtajana normaalisti
+
+413
+00:19:18,322 --> 00:19:20,592
+ihmisten kanssa.
+
+414
+00:19:21,022 --> 00:19:23,362
+Mutta kyllä siellä on aina
+ollut se devaaminen mukana,
+
+415
+00:19:23,362 --> 00:19:26,252
+ja nyt siellä ei ole enää
+sitä devaamista mukana.
+
+416
+00:19:26,942 --> 00:19:27,442
+Enemmän
+
+417
+00:19:27,442 --> 00:19:29,322
+tuotekehittämistä.
+Nimenomaan, kyllä.
+
+418
+00:19:29,322 --> 00:19:31,662
+Ja ratkaisuiden
+löytämistä ja iterointia,
+
+419
+00:19:31,662 --> 00:19:36,372
+ja sitä kuuluisaa makua.
+
+420
+00:19:37,470 --> 00:19:39,337
+Hyvä kysymys.
+
+421
+00:19:39,337 --> 00:19:41,937
+Mikä se oli se syntaksi,
+
+422
+00:19:41,937 --> 00:19:46,417
+mihin törmäsit tuossa,
+
+423
+00:19:46,417 --> 00:19:49,377
+mainitsit tässä joku päivä?
+
+424
+00:19:49,377 --> 00:19:53,757
+Oli joku ERP vai CRM?
+
+425
+00:19:53,757 --> 00:19:54,997
+Niin, siis Common Lisp.
+
+426
+00:19:54,997 --> 00:19:58,127
+Joo, aivan, kun siis mä
+en muista mikä siihen.
+
+427
+00:19:59,037 --> 00:20:01,977
+artikkelin vaan, missä
+sanottiin, että Common Lisp,
+
+428
+00:20:01,977 --> 00:20:04,837
+joka on siis tosi vanha
+ohjelmointikieli,
+
+429
+00:20:04,837 --> 00:20:09,877
+Lisp on siis list processing ja
+John McCarthy aikoinaan kehitti
+
+430
+00:20:09,877 --> 00:20:13,557
+sen nimenomaan tekoälykehitykseen.
+
+431
+00:20:13,557 --> 00:20:16,537
+Ja siinä se tavallaan
+voima tulee siitä,
+
+432
+00:20:16,537 --> 00:20:19,337
+että se ohjelmakoodi on dataa,
+
+433
+00:20:19,337 --> 00:20:24,337
+eli se ohjelmakoodi voi muokata
+sitä omaa koodiaan yhtä helposti
+
+434
+00:20:24,337 --> 00:20:27,037
+kuin se tekee sitä koodia.
+
+435
+00:20:27,037 --> 00:20:30,537
+Eli siinä on semmoinen
+tavallaan ouroboros hetki,
+
+436
+00:20:30,537 --> 00:20:34,237
+että sä pystyt sitä, sä voit
+manipuloida sitä ohjelmaa kuin sä
+
+437
+00:20:34,237 --> 00:20:36,097
+käsittelisit mitä tahansa dataa,
+
+438
+00:20:36,097 --> 00:20:38,757
+ja sä voit ajaa sitä ohjelmaa
+rekursiivisesti tavallaan sitten
+
+439
+00:20:38,757 --> 00:20:40,277
+aina sen uuden koodin kanssa.
+
+440
+00:20:40,277 --> 00:20:44,497
+Ja siis Common Lisp on tavallaan
+sitten tämmöinen kokoelma ja
+
+441
+00:20:44,497 --> 00:20:50,797
+yhdistelmä erilaisia
+kokonaisuuksia,
+
+442
+00:20:50,797 --> 00:20:53,517
+niin kuin objektimallia
+ja tämän tyyppistä,
+
+443
+00:20:53,517 --> 00:20:59,807
+mikä sitten on koottu muutamaan
+eri standardin implementaatioon.
+
+444
+00:21:01,037 --> 00:21:03,937
+Ja tosiaan sitten
+joku väitti sitten,
+
+445
+00:21:03,937 --> 00:21:07,097
+että tämä Common Lisp on nyt
+maailman paras ohjelmointikieli
+
+446
+00:21:07,097 --> 00:21:11,857
+nimenomaan kielimallien kanssa,
+koska se on lyhyttä ja se on
+
+447
+00:21:11,857 --> 00:21:16,717
+sen ilmaisuvoima on valtava sen makrojen ja CLOSin,
+
+448
+00:21:16,717 --> 00:21:19,337
+joka on tämä Common Lisp
+Object System kautta,
+
+449
+00:21:19,337 --> 00:21:24,117
+niin sä pystyt luomaan tämmöisiä
+minikieliä sen kanssa helposti,
+
+450
+00:21:24,117 --> 00:21:28,547
+joilla sä sitten pystyt ilmaisemaan
+sen ongelman tosi nopeasti.
+
+451
+00:21:28,597 --> 00:21:32,917
+tiiviisti, jolloin sitten taas
+se on token-tehokasta ja nämä
+
+452
+00:21:32,917 --> 00:21:34,537
+mallit osaavat Lispiä tosi hyvin,
+
+453
+00:21:34,537 --> 00:21:39,087
+että mikä voisi
+ollakaan enää parempaa.
+
+454
+00:21:39,177 --> 00:21:42,197
+Ja sitten mä siinä tosiaan,
+se oli junamatkalla,
+
+455
+00:21:42,197 --> 00:21:43,317
+niin mä promptailin sitten,
+
+456
+00:21:43,317 --> 00:21:46,697
+että millainen olisi tavallaan
+nyt Clauden mielestä maailman
+
+457
+00:21:46,697 --> 00:21:47,397
+paras ERP.
+
+458
+00:21:47,397 --> 00:21:53,657
+Jos nyt voitaisiin tehdä ihan
+peruslähtökohdista Common Lispillä
+
+459
+00:21:53,657 --> 00:21:55,257
+tämmöinen DSL,
+
+460
+00:21:55,257 --> 00:21:57,637
+nimenomaan vaikka
+toiminnanohjausjärjestelmään,
+
+461
+00:21:57,637 --> 00:21:58,697
+niin miltä se näyttäisi?
+
+462
+00:21:58,697 --> 00:22:00,417
+Ei se huono ollut.
+
+463
+00:22:00,417 --> 00:22:04,297
+Siinä oli tiettyä eleganssia,
+
+464
+00:22:04,297 --> 00:22:07,777
+mistä mä tykkäsin ja kävin
+siinä pitkän keskustelun siitä,
+
+465
+00:22:07,777 --> 00:22:10,277
+että miksi aina kuitenkin
+ERPeihin tarvitaan kaikenlaista
+
+466
+00:22:10,277 --> 00:22:14,937
+purkkaa ja poikkeuksen poikkeusta
+ja escape hatcheja ja kaikkia,
+
+467
+00:22:14,937 --> 00:22:17,337
+että kun meillä on hieno malli
+tässä olemassa maailmassa ja
+
+468
+00:22:17,337 --> 00:22:18,357
+sitten joku tulee ja sanoo,
+
+469
+00:22:18,357 --> 00:22:20,957
+että kun mulla on tämmöinen
+lasku, joka tulee just näin,
+
+470
+00:22:20,957 --> 00:22:23,727
+niin miten sen
+pystyisi mallintamaan.
+
+471
+00:22:23,957 --> 00:22:26,197
+Se oli itse asiassa ihan
+mielenkiintoinen keskustelu ja
+
+472
+00:22:26,197 --> 00:22:28,857
+löydettiin jopa ratkaisuja
+siihen nyt sitten tässä uudessa
+
+473
+00:22:28,857 --> 00:22:32,317
+maailmassa, miten tämmöisiä
+perinteisesti hankalia ongelmia,
+
+474
+00:22:32,317 --> 00:22:34,017
+missä maailma tulee vastaan,
+
+475
+00:22:34,017 --> 00:22:35,857
+ei välttämättä sitten olisikaan
+ihan samalla tavalla,
+
+476
+00:22:35,857 --> 00:22:39,897
+koska siinä pystyy mukautumaan
+huomattavasti nopeammin siihen
+
+477
+00:22:39,897 --> 00:22:42,337
+muuttuvaan ympäristöön
+näiden kielimallien kanssa,
+
+478
+00:22:42,337 --> 00:22:44,937
+koska se toteuttaminen on
+niin paljon nopeampaa.
+
+479
+00:22:44,937 --> 00:22:50,117
+Mitäköhän tapahtuu maailmassa?
+
+480
+00:22:50,117 --> 00:22:54,117
+Kun on hirveä määrä legacy
+softaa ja legacy ERP,
+
+481
+00:22:54,117 --> 00:22:55,957
+mitkä ei ole kauhean tehokkaita,
+
+482
+00:22:55,957 --> 00:22:58,377
+niitä on varmaan tosi vaikea
+nykyään myös ylläpitää.
+
+483
+00:22:58,377 --> 00:23:02,217
+Minusta tuntuu, että tämä
+perinteinen maailma,
+
+484
+00:23:02,217 --> 00:23:07,217
+joka ei ole tämä
+teknologiakuplassa vielä,
+
+485
+00:23:07,217 --> 00:23:09,257
+tulee tuolta vähän perästä.
+
+486
+00:23:09,257 --> 00:23:12,197
+Siellä on kaikenlaista
+custom built ERPejä,
+
+487
+00:23:12,197 --> 00:23:15,437
+mitkä toimii vieläkin
+komentoriviltä.
+
+488
+00:23:15,437 --> 00:23:17,037
+Niiden kanssa pärjätään,
+
+489
+00:23:17,037 --> 00:23:19,457
+koska kukaan ei ole
+halunnut sörkkiä niitä.
+
+490
+00:23:19,457 --> 00:23:21,377
+Mutta sitten se on
+varmaan, veikkaisin,
+
+491
+00:23:21,377 --> 00:23:23,497
+että tuolla on hirveä
+määrä pullonkauloja,
+
+492
+00:23:23,497 --> 00:23:26,747
+mitä nämä vanhat
+järjestelmät tekevät.
+
+493
+00:23:27,897 --> 00:23:32,987
+Tuleeko siihen iso muutos
+ja kenen toimesta?
+
+494
+00:23:33,037 --> 00:23:35,237
+Se jää nähtäväksi.
+
+495
+00:23:35,237 --> 00:23:38,187
+Ei, mä haluan vastauksia.
+
+496
+00:23:38,717 --> 00:23:40,717
+Kyllä mun veikkaus on, että tulee.
+
+497
+00:23:40,717 --> 00:23:44,187
+Kyllä mä veikkaan,
+että tulee iso muutos.
+
+498
+00:23:44,197 --> 00:23:44,717
+Tämä on sen takia,
+
+499
+00:23:44,717 --> 00:23:50,967
+koska nyt esimerkiksi just
+Claude osaa COBOLiakin.
+
+500
+00:23:51,177 --> 00:23:53,397
+Aivan. Ei tarvita enää COBOL.
+
+501
+00:23:53,397 --> 00:23:56,177
+Niitähän on varsinkin
+ollut vaikea löytää niitä
+
+502
+00:23:56,177 --> 00:23:57,457
+COBOL-koodereita. Eli
+
+503
+00:23:57,457 --> 00:24:00,677
+COBOL on nimenomaan pankeissa
+ollut usein vanhemmat.
+
+504
+00:24:00,677 --> 00:24:01,837
+Joo, kyllä.
+
+505
+00:24:01,837 --> 00:24:05,587
+Se oli tämmöinen ensimmäinen
+olio-ohjelmointi.
+
+506
+00:24:06,997 --> 00:24:10,137
+Business-oriented
+language on se BOL siinä,
+
+507
+00:24:10,137 --> 00:24:13,357
+eli se on nimenomaan liiketoiminnan
+tarpeisiin kehitetty
+
+508
+00:24:13,357 --> 00:24:14,947
+ohjelmointikieli.
+
+509
+00:24:15,517 --> 00:24:18,677
+Silloin oli myöskin aikoinaan,
+kun oli Ruby on Rails ja sitten
+
+510
+00:24:18,677 --> 00:24:20,907
+oli COBOL on Cogs.
+
+511
+00:24:21,437 --> 00:24:22,777
+Naurattaa monesta syystä.
+
+512
+00:24:22,777 --> 00:24:23,967
+Kyllä.
+
+513
+00:24:24,588 --> 00:24:27,348
+Veikkaan, että tulee iso
+ja nimenomaan just se,
+
+514
+00:24:27,348 --> 00:24:30,508
+että kun pääsee niihin
+legacy-systeemeihin käsiksi ja
+
+515
+00:24:30,508 --> 00:24:35,548
+kehittämään niistä sitä
+seuraavaa sukupolvea,
+
+516
+00:24:35,548 --> 00:24:36,888
+niin onhan se ihan selvää,
+
+517
+00:24:36,888 --> 00:24:40,488
+että kehitys saattaa
+kehittyä vielä nopeamminkin.
+
+518
+00:24:40,488 --> 00:24:43,588
+Mutta meinaatko, että niitä
+käytettäisiin, sanotaan,
+
+519
+00:24:43,588 --> 00:24:46,028
+että on joku
+legacy-COBOL-systeemi,
+
+520
+00:24:46,028 --> 00:24:47,808
+ja niitä jatkettaisiin sillä,
+
+521
+00:24:47,808 --> 00:24:51,178
+eikä vaikka uudelleenkirjoitettaisiin
+tietenkin vaikka Rustilla?
+
+522
+00:24:51,248 --> 00:24:53,568
+Mutta mä tarkoitan
+sitä, että nimenomaan,
+
+523
+00:24:53,568 --> 00:24:55,968
+että koska Claude osaa COBOLia,
+
+524
+00:24:55,968 --> 00:24:59,178
+niin se osaa myöskin
+kääntää COBOLia Rustiksi.
+
+525
+00:25:00,268 --> 00:25:02,248
+No ehkä Rust on tavallaan sitten,
+
+526
+00:25:02,248 --> 00:25:06,198
+jos sitä ei tarvi itse kattoo, niin ihan kiva kieli.
+
+527
+00:25:07,708 --> 00:25:09,548
+Mutta sanoo Zig-mies.
+
+528
+00:25:09,548 --> 00:25:11,468
+Tää on niinku aina...
+
+529
+00:25:11,468 --> 00:25:13,858
+Ai teillä on semmonen
+mies joukossa.
+
+530
+00:25:14,028 --> 00:25:15,398
+Kyllä.
+
+531
+00:25:15,908 --> 00:25:17,828
+Tässä täytyy aina valita puolensa,
+
+532
+00:25:17,828 --> 00:25:21,848
+että mä käytän Vimiä enkä
+Emacsia ja Zigiä enkä Rustia.
+
+533
+00:25:21,848 --> 00:25:24,668
+Nää on tämmösiä elämänvalintoja.
+
+534
+00:25:24,668 --> 00:25:25,508
+Mä tykkään sanoa,
+
+535
+00:25:25,508 --> 00:25:30,268
+että se Zig on huomattavasti
+mukavamman näköistä kuin Rust.
+
+536
+00:25:30,268 --> 00:25:36,068
+Joo, kaikin puolin. Mutta
+joo, että nimenomaan,
+
+537
+00:25:36,068 --> 00:25:39,908
+että me saadaan niille uusi
+elämä niille järjestelmille ja
+
+538
+00:25:39,908 --> 00:25:42,088
+sitten kun me ollaan
+konvertoineet ne,
+
+539
+00:25:42,088 --> 00:25:47,428
+niin niitä ehkä voi lähteä
+korvaamaan ja vähitellen päästään
+
+540
+00:25:47,428 --> 00:25:50,408
+niiden ikeestä. On
+
+541
+00:25:50,408 --> 00:25:54,448
+sellainen veikkaus, että
+tulee paljon toimijoita,
+
+542
+00:25:54,448 --> 00:25:57,688
+jotka tulee keskittymään
+tämmöisiin vanhojen järjestelmien
+
+543
+00:25:57,688 --> 00:26:01,228
+uusimiseen. Enkä puhu siis
+isoista konsulttitaloista,
+
+544
+00:26:01,228 --> 00:26:02,208
+vaan tulee, mä veikkaan,
+
+545
+00:26:02,208 --> 00:26:05,108
+että tulee semmoisia
+pieniä työryhmiä,
+
+546
+00:26:05,108 --> 00:26:09,308
+jotka osaa käyttää tekoälytyökaluja riittävästi,
+ja sitä osaamista, että osaa arvioida
+
+547
+00:26:09,308 --> 00:26:12,268
+sitä outputia, mitä sieltä tulee.
+
+548
+00:26:12,268 --> 00:26:14,168
+Se, mikä mulle tulee
+vähän tuossa mieleen,
+
+549
+00:26:14,168 --> 00:26:17,558
+on vaan se tavallaan liability.
+
+550
+00:26:18,908 --> 00:26:21,288
+Jos sulla on pieni yritys,
+
+551
+00:26:21,288 --> 00:26:25,768
+niin jos sä mokaat tuommoisen
+pankin systeemin konvertoinnin,
+
+552
+00:26:25,768 --> 00:26:26,728
+niin tulee itku,
+
+553
+00:26:26,728 --> 00:26:29,068
+että tavallaan miten sä vakuutat,
+
+554
+00:26:29,068 --> 00:26:35,468
+kirjaimellisesti vakuutat sen
+sun liiketoiminnan silleen,
+
+555
+00:26:35,468 --> 00:26:38,508
+että jos tulee tehtyä
+joku isompi hikka,
+
+556
+00:26:38,508 --> 00:26:41,628
+että sitten selviää
+hengissä siitä.
+
+557
+00:26:41,628 --> 00:26:44,868
+Mä ehkä ajattelin, että ehkä
+pankeille ei ole nämä pienet.
+
+558
+00:26:44,868 --> 00:26:46,908
+Mä mietin enemmän,
+kun tuolla on...
+
+559
+00:26:46,908 --> 00:26:49,648
+Niin semmoista ihan tavallaan,
+joo, semmoista, joo, okei,
+
+560
+00:26:49,648 --> 00:26:50,388
+nyt mä ymmärrän. Niin
+
+561
+00:26:50,388 --> 00:26:53,548
+kuin pienempää yritystä,
+pk-firmaa ja kaikenlaista,
+
+562
+00:26:53,548 --> 00:26:55,208
+jotka juoksee tuolla perässä,
+
+563
+00:26:55,208 --> 00:26:57,648
+jotka on niiden omien
+pullonkaulojen parissa.
+
+564
+00:26:57,648 --> 00:26:58,628
+Siellä on paljon
+
+565
+00:26:58,628 --> 00:27:01,898
+oikeutta. Kyllä, se on
+sitten erityisesti.
+
+566
+00:27:02,148 --> 00:27:05,758
+niihin isoihin toimijoihin
+tai isoihin tiimeihin.
+
+567
+00:27:06,368 --> 00:27:10,468
+Sitten tulee mielenkiintoinen
+joku industry siihen ympärille.
+
+568
+00:27:10,468 --> 00:27:11,172
+Kyllä. Niin,
+
+569
+00:27:11,172 --> 00:27:16,712
+että kuten rakennuksille rakennetaan
+ensin vähän rakennustelineet
+
+570
+00:27:16,712 --> 00:27:19,072
+ja suojat sen
+restauroinnin ajaksi,
+
+571
+00:27:19,072 --> 00:27:22,092
+niin samalla tavalla meidän
+täytyy rakentaa testikattavuus ja
+
+572
+00:27:22,092 --> 00:27:26,212
+sitä kautta varmistua, että
+se mitä se uusi softa tekee,
+
+573
+00:27:26,212 --> 00:27:28,392
+niin on vastaava kuin mitä
+se vanha softa tekee.
+
+574
+00:27:28,392 --> 00:27:33,352
+Näissä kaikissa nämä uudet
+meidän työkalut auttavat.
+
+575
+00:27:33,352 --> 00:27:34,312
+Kyllä.
+
+576
+00:27:34,312 --> 00:27:35,932
+Ja voisi kuvitella,
+
+577
+00:27:35,932 --> 00:27:40,352
+että myös siirtyminen uusiin
+järjestelmiin pitäisi olla nykyään
+
+578
+00:27:40,352 --> 00:27:44,832
+helpompaa. Kaikenlaisen
+migraatiokoodin generoiminen on aika
+
+579
+00:27:44,832 --> 00:27:46,312
+no-braineria kielimallille.
+
+580
+00:27:46,312 --> 00:27:51,352
+Ja se, että kun nykyään ei
+välttämättä edes tarvita jokaisen
+
+581
+00:27:51,352 --> 00:27:54,792
+järjestelmän väliin integraatioita,
+missä ennen on tarvittu,
+
+582
+00:27:54,792 --> 00:27:58,432
+eli meillä on tämmöinen
+värkki nimeltä Claude,
+
+583
+00:27:58,432 --> 00:28:01,712
+ja jos sulla on API, MCP
+tai CLI siihen värkkiin,
+
+584
+00:28:01,712 --> 00:28:04,252
+niin sä pystyt käyttämään
+Claudea niiden liimaamisessa.
+
+585
+00:28:04,252 --> 00:28:07,072
+Olen käyttänyt tosi paljon
+migraatioissa esimerkiksi silleen,
+
+586
+00:28:07,072 --> 00:28:12,212
+että kolmannen osapuolen
+järjestelmästä ollaan siirretty dataa
+
+587
+00:28:12,212 --> 00:28:16,832
+uuteen järjestelmään ja
+se on tehty Claudella.
+
+588
+00:28:16,832 --> 00:28:21,172
+Paljon vielä sellaista tavallaan
+realisoimatonta potentiaalia
+
+589
+00:28:21,172 --> 00:28:26,292
+pitkin poikin kenttää
+ja eri toimialoilla,
+
+590
+00:28:26,292 --> 00:28:27,552
+varsinkin sellaisissa
+toimialoissa,
+
+591
+00:28:27,552 --> 00:28:30,252
+jotka tulee teknologisesti
+vähän jäljessä.
+
+592
+00:28:30,252 --> 00:28:33,112
+Tässä aina välillä itse
+välillä unohtuu, kun tuntuu,
+
+593
+00:28:33,112 --> 00:28:34,612
+että on ihan jäljessä itse,
+
+594
+00:28:34,612 --> 00:28:37,352
+kun kaikki tapahtuu ympärillä niin nopeasti.
+
+595
+00:28:37,352 --> 00:28:41,032
+Niin, nopeasti, mutta kyllä me
+aika alkutekijöissä tässä ollaan.
+
+596
+00:28:41,032 --> 00:28:44,112
+Tässä on vielä paljon matkaa,
+mielenkiintoisia suuntia,
+
+597
+00:28:44,112 --> 00:28:48,672
+niin paljon kaikkea sellaista
+toolingia ja frameworkia tähän
+
+598
+00:28:48,672 --> 00:28:50,172
+ympärille rakennettavaa,
+
+599
+00:28:50,172 --> 00:28:55,112
+että voidaan tehdä
+luotettavia järjestelmiä.
+
+600
+00:28:55,112 --> 00:28:56,882
+Kyllähän systeemit.
+
+601
+00:28:56,972 --> 00:29:00,112
+Ja tärkeää on taas muistaa,
+ettei tehdä niitä virheitä.
+
+602
+00:29:00,112 --> 00:29:00,452
+Ei
+
+603
+00:29:00,452 --> 00:29:04,142
+elämässä eikä softassa.
+
+604
+00:29:04,452 --> 00:29:08,402
+Eikä varsinkaan
+konvertointiprojekteissa.
+
+605
+00:29:08,652 --> 00:29:12,042
+Kiitos. Hyvä setti.
+
